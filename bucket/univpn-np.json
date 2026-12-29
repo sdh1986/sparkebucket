@@ -1,13 +1,13 @@
 {
-    "version": "10781.19.1.0625",
+    "version": "10781.21.0.1222",
     "description": "UniVPN Client 远程接入终端方案",
     "homepage": "https://www.leagsoft.com/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://www.leagsoft.com/doc/article/103107.html"
     },
-    "url": "https://download.leagsoft.com/download/UniVPN/win/univpn-win-full-10781.19.1.0625-signed.zip",
-    "hash": "a1e08be0024d44534457b0c411aa094354f8fe8b5e490bdd47b0b574ede89a88",
+    "url": "https://download.leagsoft.com/download/UniVPN/win/univpn-win-full-10781.21.0.1222-signed.zip",
+    "hash": "e9760f8c5db023a9a8d18e1d837edd214ff90446ba561b6cf2f90f0b96e42e96",
     "installer": {
         "script": "Start-Process -Wait -FilePath (Get-ChildItem -Path \"$dir\" -Filter '*.exe' -Recurse | Select-Object -First 1).FullName -ArgumentList '/S' -Verb RunAs | Out-Null"
     },
